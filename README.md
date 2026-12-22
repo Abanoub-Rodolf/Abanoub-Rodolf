@@ -22,7 +22,7 @@ I build AI systems people can adopt, operate, and trust. Work spans AI enablemen
 
 **[rag-eval-toolkit](https://pypi.org/project/rag-eval-toolkit/)**: Python toolkit for evaluating RAG pipelines with LLM-as-judge scoring, retrieval metrics, and hallucination checks. On [PyPI](https://pypi.org/project/rag-eval-toolkit/), MIT. `pip install rag-eval-toolkit`
 
-**[ThynkQ](https://thynkq.com)**: AI engineering studio for MVP development, AI integration, and fractional CTO work.
+**[ThynkQ](https://thynkq.com)**: AI research lab that builds software for businesses, including MCP security and evaluation tools.
 
 ---
 
