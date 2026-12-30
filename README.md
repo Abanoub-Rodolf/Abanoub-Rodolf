@@ -42,4 +42,4 @@ TypeScript · Next.js · React · Vercel · Firebase · Stripe · Python · Dock
 ### Links
 
 - Agency: [thynkq.com](https://thynkq.com)
-- Email: abanoub.rodolf@gmail.com
+- Email: rodolf@thynkq.com
