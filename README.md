@@ -10,7 +10,7 @@ I build AI systems people can adopt, operate, and trust. Work spans AI enablemen
 [![mcp-scan on npm](https://img.shields.io/npm/dm/mcp-scan?label=mcp-scan%20downloads&color=005bb5)](https://www.npmjs.com/package/mcp-scan)
 [![rag-eval-toolkit on PyPI](https://img.shields.io/pypi/v/rag-eval-toolkit?label=rag-eval-toolkit&color=005bb5)](https://pypi.org/project/rag-eval-toolkit/)
 
-**New York City** · U.S. permanent work authorization · No sponsorship required · Open to NYC and U.S. remote leadership roles
+**New York City** · Open to NYC and U.S. remote leadership roles
 
 ---
 
